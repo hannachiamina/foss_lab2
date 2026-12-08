@@ -1,3 +1,4 @@
 Audacity
 Inkscape
 LibreOffice
+VLC Media Player
